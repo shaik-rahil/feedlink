@@ -1,0 +1,6 @@
+django>=5.1,<7.0
+djangorestframework>=3.15
+djangorestframework-simplejwt>=5.3
+whitenoise>=6.7
+dj-database-url>=2.2
+psycopg2-binary>=2.9
